@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-27T01:48:50 GMT-08:00" name="Default suite" finished-at="2025-12-27T01:49:01 GMT-08:00" duration-ms="10254">
+    <groups>
+    </groups>
+    <test started-at="2025-12-27T01:48:50 GMT-08:00" name="Default test" finished-at="2025-12-27T01:49:01 GMT-08:00" duration-ms="10254">
+      <class name="com.easemytrip.EaseMyTripCaseStudy">
+        <test-method signature="easeTrip()[pri:0, instance:com.easemytrip.EaseMyTripCaseStudy@5e0e82ae]" started-at="2025-12-27T01:48:50 GMT-08:00" name="easeTrip" finished-at="2025-12-27T01:49:01 GMT-08:00" duration-ms="10203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- easeTrip -->
+      </class> <!-- com.easemytrip.EaseMyTripCaseStudy -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
